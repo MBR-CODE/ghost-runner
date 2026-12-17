@@ -2,11 +2,10 @@
 
 A fast 3-lane endless runner for the browser, built in **TypeScript** with **LittleJS** and custom Canvas 2D rendering. Dodge, jump and slide past graveyard obstacles, collect coins, and chase a higher score each run.
 
+### ▶ [Play it in your browser](https://ghostrunner.mrajab.com)
+Works on phones too: swipe to change lanes, jump and slide.
+
 Originally made for **EGYCON Halloween 3** (October 2026), where it ran inside the official EGYCON Quest app: **about 200 players logged 8,088 runs.** This repository is a standalone version that runs on its own in any browser, with no backend.
-
-<!-- TODO: gameplay GIF here, e.g. ![Ghost Runner gameplay](docs/gameplay.gif) -->
-
-<!-- TODO: ▶ Play in your browser: link once deployed -->
 
 ---
 
@@ -41,8 +40,11 @@ Originally made for **EGYCON Halloween 3** (October 2026), where it ran inside t
 - Custom Canvas 2D renderers for the track, player, obstacles, pickups and effects
 - Vite for dev and build, Vitest for 263 unit tests
 - Best score and settings saved in localStorage
+- Hosted on Cloudflare; every push to `main` builds and deploys automatically
 
 ## Running it
+
+The easiest way is to [play it online](https://ghostrunner.mrajab.com). To run it yourself:
 
 ```
 npm install
